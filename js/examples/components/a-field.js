@@ -40,4 +40,6 @@ class AField extends AbstractElement {
 	}
 }
 
+document.querySelectorAll('.a-field').forEach((_) => new AField(_));
+
 export default AField;
